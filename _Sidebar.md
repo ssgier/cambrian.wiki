@@ -7,4 +7,4 @@
 
 **Parameter Types**
 
-* [`real`](https://github.com/ssgier/cambrian/wiki/The-Real-Type)
+* [`real`](https://github.com/ssgier/cambrian/wiki/real)
