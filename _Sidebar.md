@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/ssgier/cambrian/wiki)
 * [Specs and Values](https://github.com/ssgier/cambrian/wiki/Specs-and-Values)
+* [Interaction Protocol Between Cambrian and the Objective Function Program](https://github.com/ssgier/cambrian/wiki/Interaction-Protocol-Between-Cambrian-and-the-Objective-Function-Program)
 
 **Parameter Types**
 
