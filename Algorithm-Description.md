@@ -1,5 +1,3 @@
-# Algorithm Description
-
 This is a very brief high-level description of the cambrian algorithm. Its purpose is to help the user understand the usage of the application.
 
 * Cambrian is a global stochastic black-box optimizer.
