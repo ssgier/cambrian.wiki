@@ -1,4 +1,3 @@
-# The `real` Type
 The `real` type represents floating point values.
 
 ## Attributes
