@@ -1,5 +1,3 @@
-# Spec Files And Values
-
 A spec is a file containing YAML written by the user. It defines the parameter space of the problem. The content of the YAML is a mapping where the keys are the parameter names and the values are nested mappings containing attributes defining the type of the parameter. For instance, the following content defines a parameter space with a floating point parameter named `x` and a boolean parameter named `y`:
 ```
 x:
