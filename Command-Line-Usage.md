@@ -24,8 +24,32 @@ Cambrian is a command line interface. It requires that the user passes a spec fi
   
 - `--quantile`: Related to `--sample-size`: this option specifies how multiple objective function values are to be summarized into one by using a quantile with linear interpolation. E.g. if the sample size is 4 and the quantile is 0.5 (this is equivalent to the median), the values 0.5, 1.0, 2.0, 3.0 will summarize info 1.5. By default, this option is set to 0.5.
   
-- `-t` or `--target-obj-func-val`: instructs termination after an objective function value equal to or less than the specified value has been observed.
+- `-t` or `--target-obj-func-val`: instructs termination after an objective function value equal to or less than the specified value has been observed. If _stochastic mode_ is used, this applies to the summarized objective function value.
   
 - `-n` or `--max-obj-func-eval`: instructs termination after a specified number of objective function evaluations.
   
 - `--terminate-after`: instructs termination after a specified amount of time has been passed. E.g. `--terminate-after 1h` or `--terminate-after 30s`.
+
+##### Examples
+Store output in a directory called "out" within the current working directory. Terminate as soon as an objective function value of 0.01 or less has been observed but no later than after 10min:
+```
+cambrian ./obj_func.sh \
+    -s spec.yaml       \
+    -o out             \
+    -t 0.01            \
+    --terminate-after 10min
+```
+
+Run 8 objective function processes concurrently. Require 5 evaluations to become eligible as _best seen individual_. Use a quantile of 0.75:
+```
+cambrian ./obj_func.sh \
+    -s spec.yaml       \
+    --num-concurrent 8 \
+    --sample-size 5    \
+    --quantile 0.75
+```
+
+Use an explicit initial guess:
+```
+cambrian ./obj_func.sh -s spec.yaml --initial-guess '{"x":1.0,"y":1.0}'
+```
