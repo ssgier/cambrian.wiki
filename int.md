@@ -14,7 +14,6 @@ x:
     scale: 1.5
     min: -1
     max: 2
-
 ```
 
 ## Example Value
