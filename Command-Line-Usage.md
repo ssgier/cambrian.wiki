@@ -8,7 +8,7 @@ Cambrian is a command line interface. It requires that the user passes a spec fi
   
 - `-s` or `--spec-file`: specifies the path of the spec file
   
-- `-o` or `--out-dir`: specifies an output directory where reporting files are to be written. See [[Output](https://github.com/ssgier/cambrian/wiki/Output)](https://github.com/ssgier/cambrian/wiki/Output) for more details.
+- `-o` or `--out-dir`: specifies an output directory where reporting files are to be written. See [Output](https://github.com/ssgier/cambrian/wiki/Output) for more details.
   
 - `-f` or `--force`: if this option is set, and the output directory already exists (e.g. because of an earlier run), cambrian will overwrite it, which results in the existing reporting files being deleted. If this option is not set and the output directory already exists, cambrian will abort with an error message.
   
