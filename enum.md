@@ -23,4 +23,4 @@ x:
 Not applicable.
 
 ## Mutation
-Replacing with a randomly selected value.
+With a certain probability (the mutation probability), replace with a randomly selected value.
