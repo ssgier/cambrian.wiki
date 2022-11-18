@@ -9,3 +9,11 @@
 **Data Types**
 
 * [`real`](https://github.com/ssgier/cambrian/wiki/real)
+* [`int`](https://github.com/ssgier/cambrian/wiki/int)
+* [`bool`](https://github.com/ssgier/cambrian/wiki/bool)
+* [`enum`](https://github.com/ssgier/cambrian/wiki/enum)
+* [`const`](https://github.com/ssgier/cambrian/wiki/const)
+* [`sub`](https://github.com/ssgier/cambrian/wiki/sub)
+* [`anon map`](https://github.com/ssgier/cambrian/wiki/anon-map)
+* [`optional`](https://github.com/ssgier/cambrian/wiki/optional)
+* [`variant`](https://github.com/ssgier/cambrian/wiki/variant)
