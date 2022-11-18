@@ -1,7 +1,7 @@
 This wiki contains information about cambrian and how to use it. Some key points:
 
 - Cambrian is a global stochastic black-box optimizer.
-- It is implemented as an _adaptive genetic algorithm_ (not described in detail [here](https://en.wikipedia.org/wiki/Genetic_algorithm), one source of information can be found [here](https://en.wikipedia.org/wiki/Genetic_algorithm)).
+- It is implemented as an _adaptive genetic algorithm_ (not described in detail here, information can be found [here](https://en.wikipedia.org/wiki/Genetic_algorithm)).
 - _Adaptive_ in this context means that the meta parameters of the algorithm (e.g. mutation rate, crossover probability, selection pressure) adapt dynamically to the problem and therefore no configuration is required of the user. The adaptation mechanism involves a mix of co-evolution with the individuals and random exploration. The details are not important from the perspective of the user.
 - The user interacts with cambrian via its command line interface. To run an optimization, the following need to be provided:
   - the definition of the parameter space in form of a spec file
