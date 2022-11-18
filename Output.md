@@ -1,6 +1,6 @@
 Cambrian produces three kinds of output:
 
-- Standard output: the best seen candidate JSON if the run succeeds.
+- Standard output: the best seen individual JSON if the run succeeds.
   
 - Standard error (only if the user passed the `--verbose` or `-v` option): logging
   
