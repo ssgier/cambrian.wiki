@@ -19,4 +19,4 @@ x:
 Not applicable.
 
 ## Mutation
-Flipping.
+With a certain probability (the mutation probability), flip.
