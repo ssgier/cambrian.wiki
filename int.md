@@ -25,4 +25,4 @@ x:
 Not applicable.
 
 ## Mutation
-Adding a number sampled from the Cauchy distribution with mean 0 and a scale proportional to the value specified in the `scale` attribute and then rounding to the nearest integer value. E.g. before: `{"x":0}`, after: `{"x":2}`.
+With a certain probability (the mutation probability), add a number sampled from the Cauchy distribution with mean 0 and a scale proportional to the value specified in the `scale` attribute and then rounding to the nearest integer value. E.g. before: `{"x":0}`, after: `{"x":2}`.
