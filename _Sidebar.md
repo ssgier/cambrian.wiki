@@ -6,6 +6,6 @@
 * [Output](https://github.com/ssgier/cambrian/wiki/Output)
 * [Command Line Usage](https://github.com/ssgier/cambrian/wiki/Command-Line-Usage)
 
-**Parameter Types**
+**Data Types**
 
 * [`real`](https://github.com/ssgier/cambrian/wiki/real)
