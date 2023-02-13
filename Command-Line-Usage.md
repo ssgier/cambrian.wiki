@@ -22,8 +22,6 @@ Cambrian is a command line interface. It requires that the user passes a spec fi
   
 - `--sample-size`: This allows the user to run cambrian in _stochastic mode_. This should be used if the result of the objective function computation is non-deterministic (e.g. subject to noise). If this option is set to a number `n`, cambrian will require the same individual to be evaluated `n` times before it becomes eligible as a _best seen individual_. However, re-evaluations are not guaranteed to happen. They depend on the objective function result of the preceeding runs: low objective function values make re-evaluation likely. By default, this option is set to 1, which implies _deterministic mode_.
   
-- `--quantile`: Related to `--sample-size`: this option specifies how multiple objective function values are to be summarized into one by using a quantile with linear interpolation. E.g. if the sample size is 4 and the quantile is 0.5 (this is equivalent to the median), the values 0.5, 1.0, 2.0, 3.0 will summarize info 1.5. By default, this option is set to 0.5.
-  
 - `-t` or `--target-obj-func-val`: instructs termination after an objective function value equal to or less than the specified value has been observed. If _stochastic mode_ is used, this applies to the summarized objective function value.
   
 - `-n` or `--max-obj-func-eval`: instructs termination after a specified number of objective function evaluations.
@@ -40,13 +38,12 @@ cambrian ./obj_func.sh \
     --terminate-after 10min
 ```
 
-Run 8 objective function processes concurrently. Require 5 evaluations to become eligible as _best seen individual_. Use a quantile of 0.75:
+Run 8 objective function processes concurrently. Require 5 evaluations to become eligible as _best seen individual_:
 ```
 cambrian ./obj_func.sh \
     -s spec.yaml       \
     --num-concurrent 8 \
-    --sample-size 5    \
-    --quantile 0.75
+    --sample-size 5
 ```
 
 Use an explicit initial guess:
